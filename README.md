@@ -1,4 +1,4 @@
-# 📄 PDF Q&A Chatbot — GenAI RAG Project
+# 📄 # 🚀 QueryDocs AI – Intelligent PDF Question Answering System
 
 A step-by-step **Retrieval Augmented Generation (RAG)** chatbot that lets you upload any PDF and ask questions about it. Built with **Groq + LangChain + ChromaDB + Streamlit**.
 
